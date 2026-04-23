@@ -1,0 +1,5 @@
+print('Welcome to this world !')
+print(47)
+print('hello ! \n')
+print('hello','world',93)
+print('welcome to my python page',end='"')
